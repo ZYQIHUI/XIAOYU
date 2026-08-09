@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+
+# 环境 & 密钥
+.env
+config.local.toml
+
+# 运行时数据
+data/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+desktop.ini
+
+# 测试敏感数据
+tests/fixtures/sensitive_*
+
+# 会话日志
+session-*.md

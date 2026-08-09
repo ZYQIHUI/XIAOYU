@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiaoyu"
+version = "0.1.0"
+description = "伴随成长的个人工作知识库 Agent"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0",
+    "numpy>=1.24",
+    "click>=8.1",
+    "tomli-w>=1.0; python_version < '3.11'",
+    "python-docx>=0.8",
+    "pymupdf>=1.23",
+    "openpyxl>=3.1",
+    "pandas>=2.0",
+    "tqdm>=4.65",
+]
+
+[project.scripts]
+kb = "kb.Transformer.cli:main"
+
+[tool.setuptools]
+packages = ["kb", "kb.QA", "kb.QA.parsers", "kb.Transformer", "kb.Menmory"]
+package-dir = { "kb" = "." }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
